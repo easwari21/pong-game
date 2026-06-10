@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #00d4ff;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    gap: 50px;
+}
+
+.score {
+    background: rgba(0, 212, 255, 0.1);
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: 2px solid #00d4ff;
+}
+
+.score h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #00d4ff;
+}
+
+.score p {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #fff;
+}
+
+#pongCanvas {
+    background: #000;
+    border: 3px solid #00d4ff;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+.controls {
+    background: rgba(0, 212, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 2px solid #00d4ff;
+}
+
+.controls p {
+    margin: 8px 0;
+    font-size: 1.1em;
+}
+
+.controls p:first-child {
+    font-weight: bold;
+    color: #00d4ff;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 900px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    #pongCanvas {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .scoreboard {
+        gap: 20px;
+    }
+
+    .score {
+        padding: 15px 25px;
+    }
+}
